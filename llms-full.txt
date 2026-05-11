@@ -1,0 +1,44 @@
+# Geotechnique — Marseille
+
+> Geotechnical engineering services in Marseille, France.
+
+## Services
+- [Ancrages](https://marseille.etudegeotechnique1.fr/ancrages/)
+- [Cbr Routier](https://marseille.etudegeotechnique1.fr/cbr-routier/)
+- [Chaussee Rigide](https://marseille.etudegeotechnique1.fr/chaussee-rigide/)
+- [Chaussee Souple](https://marseille.etudegeotechnique1.fr/chaussee-souple/)
+- [Colonnes Ballastees](https://marseille.etudegeotechnique1.fr/colonnes-ballastees/)
+- [Confidentialite](https://marseille.etudegeotechnique1.fr/confidentialite/)
+- [Densite Cone Sable](https://marseille.etudegeotechnique1.fr/densite-cone-sable/)
+- [Essai Cpt](https://marseille.etudegeotechnique1.fr/essai-cpt/)
+- [Essais Proctor](https://marseille.etudegeotechnique1.fr/essais-proctor/)
+- [Excavations Profondes](https://marseille.etudegeotechnique1.fr/excavations-profondes/)
+- [Granulometrie](https://marseille.etudegeotechnique1.fr/granulometrie/)
+- [Injections](https://marseille.etudegeotechnique1.fr/injections/)
+- [Investigation](https://marseille.etudegeotechnique1.fr/investigation/)
+- [Isolation Sismique](https://marseille.etudegeotechnique1.fr/isolation-sismique/)
+- [Limites Atterberg](https://marseille.etudegeotechnique1.fr/limites-atterberg/)
+- [Liquefaction](https://marseille.etudegeotechnique1.fr/liquefaction/)
+- [Masw](https://marseille.etudegeotechnique1.fr/masw/)
+- [Microzonage Sismique](https://marseille.etudegeotechnique1.fr/microzonage-sismique/)
+- [Murs Soutenement](https://marseille.etudegeotechnique1.fr/murs-soutenement/)
+- [Permeabilite In Situ](https://marseille.etudegeotechnique1.fr/permeabilite-in-situ/)
+- [Pieux](https://marseille.etudegeotechnique1.fr/pieux/)
+- [Puits Inspection](https://marseille.etudegeotechnique1.fr/puits-inspection/)
+- [Radiers](https://marseille.etudegeotechnique1.fr/radiers/)
+- [Refraction Sismique](https://marseille.etudegeotechnique1.fr/refraction-sismique/)
+- [Resistivite](https://marseille.etudegeotechnique1.fr/resistivite/)
+- [Semelles](https://marseille.etudegeotechnique1.fr/semelles/)
+- [Sondages Spt](https://marseille.etudegeotechnique1.fr/sondages-spt/)
+- [Stabilite Talus](https://marseille.etudegeotechnique1.fr/stabilite-talus/)
+- [Surveillance Excavations](https://marseille.etudegeotechnique1.fr/surveillance-excavations/)
+- [Triaxial](https://marseille.etudegeotechnique1.fr/triaxial/)
+- [Tunnels Sol Mou](https://marseille.etudegeotechnique1.fr/tunnels-sol-mou/)
+- [Vibrocompactage](https://marseille.etudegeotechnique1.fr/vibrocompactage/)
+
+## Contact
+- Website: https://marseille.etudegeotechnique1.fr/
+
+## About
+This site provides geotechnical engineering services in Marseille, France.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
